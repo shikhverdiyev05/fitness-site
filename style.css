@@ -1,0 +1,337 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* =================== COLOR ==================== */
+:root{
+    --red: #fd634e;
+    --green: #a2ca28;
+    --gray: #656e74;
+    --dark: #0c1119;
+}
+.bggreen{background-color: var(--green);}
+.bgred{background-color: var(--red);}
+
+.white{color: white;}
+.green{color: var(--green);}
+.red{color: var(--red);}
+
+/* ============================================== */
+
+/* ============================================== */
+
+header{
+    background: url(img/headerbg.jpg) 55% 50%;
+    height: 100vh;
+    position: relative;
+    background-size: cover;
+}
+
+.head-bottom{
+    position: absolute;
+    width: 100%;
+    bottom: 140px;
+    text-align: center;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px 50px;
+}
+menu{text-align: center;}
+menu li{
+    color: #fff; 
+    font: normal 1em 'Trebuchet MS'; 
+    word-spacing: 2px;
+    padding: 3px 0 ;
+}
+.head-bottom1{
+    font: normal 2.2em 'Trebuchet MS' , sans-serif;  
+    text-transform: uppercase;
+    color: white;
+}
+.head-bottom5{
+    font: bold 1em 'Trebuchet MS' , sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 5px 20px;
+    color: white;
+}
+
+/* ============================================================= */
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+article{ margin: 20px 0;}
+article *{color: white;}
+article i { font-size: 2.5em; }
+.art-head{ font: normal 1.6em 'Trebuchet MS' , sans-serif; margin: 20px 0;}
+.art-txt{ font: normal 1.1em 'Trebuchet MS' , sans-serif; margin: 5px 0;}
+.art-link{ font: normal 1.1em 'Trebuchet MS' , sans-serif; padding: 5px 0;}
+
+/* ============================================================= */
+.fitness, .yourbody , .right , .left { height: 100vh; padding: 0;}
+.fitness-img , .left-img , .right-img{ height: 50vh; }
+.fitness-img img , .left-img img , .right-img img{ 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover;
+}
+.topcard-txt , .middle-left-txt , .middle-right-txt , .end-left-txt ,.end-right-txt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    padding: 20px;
+    text-align: left;
+    background-color: #fff;
+}
+.middle-right-txt , .end-left-txt{
+    background-color: var(--green);
+    color:#fff;
+    text-align: left;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.end-left-txt h5{width: 100%;}
+.end-left-txt i { float: right; color: white;}
+.fitness-head5{
+    font: normal 1em 'Gill Sans MT' , sans-serif;
+    text-transform: uppercase;
+    padding: 20px 0 5px 0;
+}
+.fitness-head1{
+    font: lighter 2.1em 'Gill Sans' , sans-serif;
+    text-transform: uppercase;
+    padding: 5px 0;
+}
+.fitness-txt , .fitness-btn{
+    font: normal 1em 'Trebuchet MS' , sans-serif;
+    padding: 10px 0;
+}
+.topcard-txt i, .middle-left-txt i, .middle-right-txt i{
+    font-size: 1.2em;
+}
+/* ============================================================= */
+
+footer{height: 150vh; background-color: var(--dark);}
+.foot-top{ 
+    background-image: url(/img/foot-img.jpg);
+    text-align: center;
+    background-size: cover;
+    background-position: 50% 50%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.foot-top-info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.foot-top-head{
+    color: #fff;
+    font: normal 2em 'Gill Sans MT' , sans-serif;
+    letter-spacing: 1px;
+}
+.foot-top-txt{
+    font: lighter 1em 'Trebuchet MS' , sans-serif;
+    color: white;
+    padding: 10px 30px;
+}
+
+.foot-bottom{ padding: 20px 30px; }
+.resources , .about-us , .sosial{
+    padding: 20px 0;
+    color: white;
+}
+
+.resources-head , .about-head , .sosial-head{
+    font: normal 1.3em "Gill Sans", sans-serif;
+    padding: 10px 0;
+}
+.resources-txt , .about-txt {
+    font: normal 1.1em "Gill Sans", sans-serif;
+    padding: 5px 0;
+}
+.sosial-icons{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+
+.sosial-icons a{
+    height: 2.5em;
+    width: 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1.7em;
+}
+.sosial-icons a i{ font-size: 1.3em; padding: 2px 0 0 0;}
+.icon-fb{background-color: #0000ff;}
+.icon-tw{background-color: #33c4f4;}
+.icon-yt{background-color: #ff0000;}
+.icon-in{background-color: #3737ff;}
+
+.foot-bottom-two{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+input {
+    width: 100%;
+    height: 40px;
+    padding: 15px 20px;
+    font-size: 1em;
+    margin: 5px 0;
+    border-radius: 5px;
+    outline: none;
+}
+.foot-btn{
+    height: 40px;
+    font-size: 1em;
+    width: 100%;
+    margin: 5px 0;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+
+
+/* ============================================================= */
+/* -------------------------RESPONSIVE--------------------------*/
+/* ============================================================= */
+
+
+@media only screen and (min-width: 768px){
+    nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: initial;
+    }
+    menu{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 50vw;
+    }
+    .head-bottom{
+        position: absolute;
+        bottom: 150px;
+        left: 100px;
+        text-align: right;
+        width: max-content;
+    }
+
+    /* --------------------------------------------------------- */
+
+    section{ padding: 0 40px; }
+
+    /* --------------------------------------------------------- */
+
+    .cards{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 20px 0;
+        margin-bottom: 40px;
+    }
+    article{
+        padding: 20px 10px;
+        max-width: 20vw;
+        min-width: 20vw;
+        margin: 0 20px;
+    }
+
+    /* --------------------------------------------------------- */
+
+    .fitness , .yourbody{ max-height: 50vh;}
+
+    .topcard-txt , .middle-left-txt ,.end-right-txt{max-width: 30vw; max-height: 500px; text-align: left;}
+    .middle-right-txt, .end-left-txt {max-width: 60vw; max-height: 500px;}
+    .left{width: 30vw;}
+    .right {width: 60vw;}
+
+    .fitness-img , .left-img , .right-img{ max-height: 500px;}
+    
+    .middle-cards , .end-cards {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+    }
+    .end-cards{flex-flow: row-reverse;}
+    .fitness , .yourbody{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+        flex-flow: row-reverse;
+        height: max-content;
+    }
+    .yourbody{
+        flex-flow: row;
+    }
+    .left , .right{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: max-content;
+    }
+
+    .fitness-img{ width: 60vw;}
+
+    .left-img{width: 30vw;}
+    .right-img{width: 60vw;}
+
+    .left-img img{object-fit: cover;}
+    .right-img img{ width: 60vw;object-fit: cover;}
+
+    /* --------------------------------------------------------- */
+
+    footer{height: 200vh; background-color: var(--dark);}
+    .foot-top{ height: 100vh; }
+    .foot-top-head{ font-size:3em; }
+    .foot-top-txt{ width: 70%;}
+
+    .foot-bottom-one{
+        display: flex; 
+        align-items: center;
+        justify-content: space-evenly;
+    }
+    .resources-head , .about-head , .sosial-head {font-size: 1.6em;}
+    .resources-txt , .about-txt {font-size: 1em;}
+    .resources{width: 20vw; }
+    .about-us{width: 20vw;}
+    .sosial{width: 20vw; text-align: center;}
+
+    .foot-bottom-two{ padding: 20px 0; align-items: end;}
+    .foot-form{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-right: 100px;
+    }
+    input[type='text']{ width: 18vw; margin: 5px 10px;}
+    input[type='email']{width: 25vw; margin: 5px 10px;}
+    .foot-btn{width: 18vw; margin: 5px 10px;}
+}
